@@ -1,12 +1,12 @@
 # GoatBuy Discord promotion
 
-Publie le même embed GoatBuy sur un webhook Discord toutes les 6 heures, avec lancement manuel possible. Le projet utilise uniquement Python standard et GitHub Actions.
+Publie le même embed GoatBuy sur un webhook Discord toutes les 3 heures, avec lancement manuel possible. Le projet utilise uniquement Python standard et GitHub Actions.
 
 ## Installation
 
 1. Ajoutez ce projet à un dépôt GitHub. Le dépôt doit être **public** pour que Discord puisse charger les images depuis les URL `raw.githubusercontent.com`.
 2. Dans **Settings → Secrets and variables → Actions**, créez le secret `DISCORD_WEBHOOK_URL` avec l’URL du webhook du salon Discord.
-3. Dans **Actions**, activez les workflows si GitHub le demande. Le workflow `GoatBuy promotion` se lance à `0 */6 * * *` et peut aussi être lancé avec **Run workflow**.
+3. Dans **Actions**, activez les workflows si GitHub le demande. Le workflow `GoatBuy promotion` se lance à `37 */3 * * *` (UTC) et peut aussi être lancé avec **Run workflow**.
 
 Le webhook est lu uniquement depuis l’environnement GitHub Actions. Le script ne l’affiche pas dans les logs. Les images du dépôt sont utilisées comme avatar (`assets/avatar.png`) et bannière (`assets/banner.webp`). Discord récupère ces images via les URL brutes du dépôt.
 
@@ -23,4 +23,4 @@ Pour publier manuellement depuis votre machine, définissez `DISCORD_WEBHOOK_URL
 - Livraison à 10 €/kg
 - [Inscription GoatBuy](https://goatbuyeu.com/)
 
-Les horaires planifiés GitHub Actions sont en UTC et le démarrage peut être légèrement décalé par GitHub.
+Les horaires planifiés GitHub Actions sont en UTC. La minute 37 évite le début d’heure, où GitHub peut retarder ou supprimer des exécutions planifiées. Le démarrage à l’heure exacte n’est pas garanti.
