@@ -26,18 +26,19 @@ def payload() -> dict:
         "username": "GoatBuy",
         "avatar_url": public_asset_url("avatar.png"),
         "embeds": [{
-            "title": "🐐 GoatBuy | Vos achats, au meilleur prix",
+            "title": "🐐 Prêt à payer moins cher ?",
             "url": SHOP_URL,
             "description": (
-                "Profitez des avantages GoatBuy dès aujourd’hui.\n\n"
-                "🎉 **-30 % automatiquement** dès la création d’un compte\n"
-                "🎟️ **380 € de coupons** disponibles\n"
+                "Tes prochains bons plans commencent ici.\n\n"
+                "✨ **30 % de réduction appliqués automatiquement**\n"
+                "dès la création de ton compte\n"
+                "🎟️ **380 € de coupons disponibles**\n"
                 "📦 **Livraison à 10 €/kg**\n\n"
-                f"[Créer mon compte GoatBuy →]({SHOP_URL})"
+                f"[DÉCOUVRIR GOATBUY →]({SHOP_URL})"
             ),
             "color": 0xF5B800,
             "image": {"url": public_asset_url("banner.webp")},
-            "footer": {"text": "GoatBuy • Offre et coupons disponibles sur le site"},
+            "footer": {"text": "GoatBuy • Crée ton compte et profite des avantages"},
         }],
     }
 
