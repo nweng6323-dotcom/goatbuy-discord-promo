@@ -2,7 +2,7 @@ name: GoatBuy promotion
 
 on:
   schedule:
-    - cron: "37 */3 * * *"
+    - cron: "37 0,3,6,9,12,15,18,21 * * *"
   workflow_dispatch:
 
 permissions:
